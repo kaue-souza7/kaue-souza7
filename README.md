@@ -35,10 +35,10 @@
 ```python
 class KaueSouza:
     def __init__(self):
-        self.name       = "Kauê Souza"
+        self.name       = "Kauê Costa Souza"
         self.role       = "Desenvolvedor de Sistemas | IA e Automação"
         self.location   = "São Paulo, SP 🇧🇷"
-        self.company    = "Podemos Consultoria Empresarial"
+        self.company    = "Podemos Consultoria Empresarial e Estratégica"
         self.focus      = ["Python", "FastAPI", "Automação", "Integração de sistemas"]
         self.stack      = ["FastAPI", "Flask", "SQLAlchemy", "PostgreSQL", "IBM Cloud"]
         self.learning   = ["Agentic AI", "watsonx Orchestrate", "Arquitetura"]
@@ -147,6 +147,7 @@ print(me.current_mission())
 |:---|:---|:---|
 | [**prisma-ai**](https://github.com/kaue-souza7/prisma-ai) | Plataforma de educação financeira para jovens adultos: 12 trilhas, 45 missões e IA para aprender fazendo | `Python` `FastAPI` `React` `TypeScript` `PostgreSQL` `Docker` |
 | [**epassProject**](https://github.com/kaue-souza7/epassProject) | Gestão escolar de ponta a ponta — web, mobile e Atena, IA local que roda dentro da escola | `Python` `FastAPI` `React` `Expo` `TypeScript` `PostgreSQL` `Docker` |
+| [**ePass (Artigo)**](http://revista.fateczl.edu.br/index.php/engetec_revista/article/view/476) | Artigo acadêmico publicado na revista da Fatec Zona Leste sobre o ePass — plataforma de gestão escolar com IA local | `Paper` `Academic` `Fatec` |
 | [**api-webservice-prefeitura**](https://github.com/kaue-souza7/api-webservice-prefeitura) | Automação de emissão de NFS-e integrada à API SOAP da Prefeitura de São Paulo | `Python` `SOAP` `XML` `lxml` |
 | [**studying-python**](https://github.com/kaue-souza7/studying-python) | Jornada completa de aprendizado em Python desde o início | `Python` `HTML` |
 | [**datascience-um**](https://github.com/kaue-souza7/datascience-um) | Curso de Data Science pela Universidade de Michigan (Coursera) | `Python` `Jupyter` |
@@ -188,3 +189,4 @@ print(me.current_mission())
 **"Code is not just syntax — it's the craft of building something from nothing."** 🔨
 
 </div>
+
