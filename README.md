@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- HEADER ANIMADO -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0d0d,50:7c3aed,100:06b6d4&height=200&section=header&text=Kau%C3%AA%20Souza&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=Desenvolvedor%20de%20Sistemas%20%7C%20IA%20%26%20Automa%C3%A7%C3%A3o%20com%20Python&descAlignY=58&descSize=20&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0d0d,50:7c3aed,100:06b6d4&height=200&section=header&text=Kau%C3%AA%20Costa%20Souza&fontSize=50&fontColor=ffffff&animation=fadeIn" width="100%"/>
 
 <!-- TYPING EFFECT -->
 <a href="https://github.com/DenverCoder1/readme-typing-svg">
